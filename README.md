@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, It's Masum 👋
 
-<!--
-**masuten11/masuten11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer focused on building clean, functional, and scalable website.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+- Based in Bangladesh   
+- Focused on continuous skill development and project building
+- Available for frontend services
+- Other interests include blogging, philosophy, self-improvement, and fiction.
+
+---
+
+## Skills
+- HTML, CSS, JavaScript
+- Tailwind CSS
+- ReactJS
+- Git & GitHub  
+- Responsive Web Design  
+- Technical Writing  
+
+---
+
+## Contact
+- Freelancer Profile: https://www.freelancer.com/u/masuten11
+- Gmail: m4suten11@gmail.com
+- WhatsApp: +880 1840578092
